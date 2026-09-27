@@ -3,12 +3,12 @@
     "org": "jaimelias",
     "app": "binance-proxy"
   },
-  "imports": {
-    "hono": "jsr:@hono/hono"
-  },
   "tasks": {
-    "dev": "deno run --watch --allow-env=PORT --allow-net=0.0.0.0,api.binance.com main.ts",
-    "start": "deno run --allow-env=PORT --allow-net=0.0.0.0,api.binance.com main.ts",
+    "dev": "deno run --watch --allow-env=PORT --allow-net=0.0.0.0,api.binance.com main.js",
+    "start": "deno run --allow-env=PORT --allow-net=0.0.0.0,api.binance.com main.js",
     "test": "deno test"
   }
 }
+
+
+
